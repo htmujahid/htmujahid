@@ -1,4 +1,9 @@
 ## Talha Mujahid
 > Software Engineer
 
-[Awesome Comparisons](https://github.com/awesome-comparisons/awesome-comparisons.github.io)
+- [Nocosheet](https://github.com/nocosheet/nocosheet)
+- [Undocx](https://github.com/htmujahid/undocx)
+- [Adatnama](https://github.com/htmujahid/adatnama)
+- [Slidx](https://github.com/htmujahid/slidx)
+- [Viewust](https://github.com/htmujahid/viewust)
+- [Webmarchy](https://github.com/htmujahid/webmarchy)
