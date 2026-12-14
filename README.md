@@ -6,5 +6,4 @@
 - [Adatnama](https://github.com/htmujahid/adatnama)
 - [Slidx](https://github.com/htmujahid/slidx)
 - [Viewust](https://github.com/htmujahid/viewust)
-- [TypeXD](https://github.com/htmujahid/typexd)
 - [Webmarchy](https://github.com/webmarchy/webmarchy.github.io)
